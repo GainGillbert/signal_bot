@@ -1,0 +1,6 @@
+ccxt
+openai
+python-dotenv
+yfinance
+requests
+flask

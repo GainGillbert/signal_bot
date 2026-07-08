@@ -1,0 +1,38 @@
+{
+  "setup_weights": {
+    "TREND_FOLLOW": 0.814,
+    "BREAKOUT": 1.0,
+    "MEAN_REVERSION": 1.0,
+    "SQUEEZE_PLAY": 1.0,
+    "ACCUMULATION_ENTRY": 1.0
+  },
+  "phase_weights": {
+    "BULL_MARKET_STRONG": 1.2,
+    "BULL_MARKET_ROTATION": 0.9,
+    "ACCUMULATION": 0.896,
+    "DISTRIBUTION": 0.7,
+    "BEAR_MARKET": 0.6,
+    "RECOVERY": 1.0
+  },
+  "indicator_reliability": {
+    "rsi_oversold": 1.0,
+    "rsi_overbought": 1.0,
+    "ema_bullish_stack": 1.0,
+    "ema_bearish_stack": 1.0,
+    "cvd_confirmed": 1.0,
+    "cvd_divergence": 1.2,
+    "volume_spike": 1.0,
+    "breakout_high": 1.0,
+    "bb_squeeze": 1.1
+  },
+  "min_confidence_override": {
+    "BEAR_MARKET": 78,
+    "DISTRIBUTION": 75,
+    "BULL_MARKET_STRONG": 65,
+    "ACCUMULATION": 68
+  },
+  "stats": {
+    "total_adjusted": 8,
+    "last_updated": "2026-07-07T17:19:50.138492"
+  }
+}
